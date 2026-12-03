@@ -22,5 +22,9 @@
 	},
 	"dependencies": {
 		"@supabase/supabase-js": "^2.99.1"
+	},
+	"overrides": {
+		"@vercel/fun": "1.4.1",
+		"tar": "^8.0.5"
 	}
 }
